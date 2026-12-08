@@ -1,0 +1,487 @@
+﻿{
+  "player": {
+    "bubby": {
+      "file": "Player/bubby.png",
+      "cell": [
+        32,
+        32
+      ],
+      "frames": 6
+    },
+    "bobby": {
+      "file": "Player/bobby.png",
+      "cell": [
+        32,
+        32
+      ],
+      "frames": 6
+    }
+  },
+  "rainbows": {
+    "rainbow_arc": {
+      "file": "Rainbows/rainbow_arc.png",
+      "cell": [
+        64,
+        32
+      ],
+      "cols": 8,
+      "rows": 4,
+      "frames": 29,
+      "animations": {
+        "create": {
+          "row": [
+            0,
+            1
+          ],
+          "start": 0,
+          "count": 16
+        },
+        "active": {
+          "row": 2,
+          "start": 16,
+          "count": 1
+        },
+        "flash": {
+          "row": 2,
+          "start": 17,
+          "count": 1
+        },
+        "expire_dissolve": {
+          "row": 2,
+          "start": 18,
+          "count": 4
+        },
+        "broken_fall": {
+          "row": 3,
+          "start": 24,
+          "count": 4
+        },
+        "impact_splash": {
+          "row": 3,
+          "start": 28,
+          "count": 3
+        }
+      }
+    },
+    "rainbow_sparkle": {
+      "file": "Rainbows/rainbow_sparkle.png",
+      "cell": [
+        32,
+        32
+      ],
+      "frames": 10,
+      "arc_origin": [
+        32,
+        16
+      ],
+      "trajectory_dxdy": [
+        [
+          -23,
+          8
+        ],
+        [
+          -22,
+          6
+        ],
+        [
+          -21,
+          2
+        ],
+        [
+          -18,
+          -2
+        ],
+        [
+          -15,
+          -5
+        ],
+        [
+          -10,
+          -9
+        ],
+        [
+          -5,
+          -10
+        ],
+        [
+          0,
+          -11
+        ],
+        [
+          5,
+          -10
+        ],
+        [
+          10,
+          -9
+        ],
+        [
+          15,
+          -5
+        ],
+        [
+          18,
+          -2
+        ],
+        [
+          21,
+          2
+        ],
+        [
+          22,
+          6
+        ],
+        [
+          23,
+          8
+        ],
+        [
+          23,
+          8
+        ]
+      ],
+      "frame_sequence": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        7,
+        8
+      ],
+      "frame_sequence_raw": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        6,
+        6,
+        6,
+        6,
+        16,
+        16,
+        18,
+        18,
+        20,
+        20,
+        22,
+        32
+      ]
+    }
+  },
+  "items": {
+    "food_small": {
+      "file": "Items/food_small.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 12,
+      "rows": 5,
+      "frames": 60
+    },
+    "diamonds_small": {
+      "file": "Items/diamonds_small.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 7,
+      "rows": 1,
+      "frames": 7
+    },
+    "crystals": {
+      "file": "Items/crystals.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 3,
+      "rows": 1,
+      "frames": 3
+    },
+    "necklaces": {
+      "file": "Items/necklaces.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 3,
+      "rows": 1,
+      "frames": 3
+    },
+    "crowns": {
+      "file": "Items/crowns.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 6,
+      "rows": 1,
+      "frames": 6
+    },
+    "keys": {
+      "file": "Items/keys.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 7,
+      "rows": 1,
+      "frames": 7
+    },
+    "rings": {
+      "file": "Items/rings.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 6,
+      "rows": 1,
+      "frames": 6
+    },
+    "sceptres_and_wands": {
+      "file": "Items/sceptres_and_wands.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 7,
+      "rows": 1,
+      "frames": 7
+    },
+    "trophies_and_medals": {
+      "file": "Items/trophies_and_medals.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 5,
+      "rows": 1,
+      "frames": 5
+    },
+    "lamps": {
+      "file": "Items/lamps.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 3,
+      "rows": 1,
+      "frames": 3
+    },
+    "hearts": {
+      "file": "Items/hearts.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 7,
+      "rows": 1,
+      "frames": 7
+    },
+    "potions_small": {
+      "file": "Items/potions_small.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 11,
+      "rows": 1,
+      "frames": 11
+    },
+    "flowers_and_clovers": {
+      "file": "Items/flowers_and_clovers.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 7,
+      "rows": 1,
+      "frames": 7
+    },
+    "stars_and_balloons": {
+      "file": "Items/stars_and_balloons.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 12,
+      "rows": 1,
+      "frames": 12
+    },
+    "powerups_small": {
+      "file": "Items/powerups_small.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 11,
+      "rows": 1,
+      "frames": 11
+    },
+    "orbs_and_crests": {
+      "file": "Items/orbs_and_crests.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 10,
+      "rows": 1,
+      "frames": 10
+    },
+    "food_large": {
+      "file": "Items/food_large.png",
+      "cell": [
+        32,
+        32
+      ],
+      "frames": 7
+    },
+    "diamonds_large": {
+      "file": "Items/diamonds_large.png",
+      "cell": [
+        32,
+        32
+      ],
+      "frames": 7
+    },
+    "potions_large": {
+      "file": "Items/potions_large.png",
+      "cell": [
+        32,
+        32
+      ],
+      "frames": 2
+    },
+    "books_large": {
+      "file": "Items/books_large.png",
+      "cell": [
+        32,
+        32
+      ],
+      "frames": 2
+    },
+    "chests_large": {
+      "file": "Items/chests_large.png",
+      "cell": [
+        32,
+        32
+      ],
+      "frames": 2
+    },
+    "coins_large": {
+      "file": "Items/coins_large.png",
+      "cell": [
+        32,
+        32
+      ],
+      "frames": 4
+    },
+    "powerups_large": {
+      "file": "Items/powerups_large.png",
+      "cell": [
+        32,
+        32
+      ],
+      "frames": 3
+    },
+    "secret_mirrors_large": {
+      "file": "Items/secret_mirrors_large.png",
+      "cell": [
+        48,
+        40
+      ],
+      "frames": 3
+    }
+  },
+  "hud": {
+    "font": {
+      "file": "HUD/font_arcade_8x8.png",
+      "cell": [
+        8,
+        8
+      ],
+      "first_ascii": 32
+    },
+    "score_popups": {
+      "file": "HUD/score_popups.png",
+      "cell": [
+        16,
+        16
+      ],
+      "cols": 10,
+      "rows": 4,
+      "frames": 38
+    },
+    "score_popups_large": {
+      "file": "HUD/score_popups_large.png",
+      "cell": [
+        48,
+        16
+      ],
+      "frames": 7
+    },
+    "status_banners": {
+      "file": "HUD/status_banners.png",
+      "cell": [
+        96,
+        16
+      ],
+      "frames": 4
+    }
+  },
+  "enemies": {
+    "caterpillar": {
+      "file": "Enemies/caterpillar.png",
+      "cell": [
+        32,
+        32
+      ],
+      "frames": 8
+    },
+    "insect_cocoon": {
+      "file": "Enemies/insect_cocoon.png",
+      "cell": [
+        32,
+        16
+      ],
+      "frames": 4
+    },
+    "monster_ghost": {
+      "file": "Enemies/monster_ghost.png",
+      "cell": [
+        32,
+        32
+      ],
+      "frames": 3
+    }
+  },
+  "bosses": {
+  }
+}
